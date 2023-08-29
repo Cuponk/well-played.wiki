@@ -24,7 +24,7 @@
 | `id` | bigint | not null, primary key |
 | `title` | string | not null, indexed |
 | `description` | text | not null |
-| `release_year` | string | not null |
+| `release_year` | number | not null |
 | `genre` | string | not null |
 | `genre_tags` | object/array | not null |
 | `studio` | string | not null |
