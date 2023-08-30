@@ -43,3 +43,16 @@
 | `accepted` | boolean | not null |
 
 * index on `sender` and `receiver`
+
+## `reviews`
+| column name | data type | details
+| - | - | - |
+| `id` | bigint | not null, primary key |
+| `author` | string | not null, foreign_key, indexed |
+| `game` | references | not null, foreign_key, indexed |
+| `body` | text | not null |
+| `ratings` | number | not null |
+| `gameplay` | number | not null |
+| `story` | number | not null |
+| `visuals` | number | not null |
+
