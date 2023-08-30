@@ -23,15 +23,10 @@
 | - | - | - |
 | `id` | bigint | not null, primary key |
 | `title` | string | not null, indexed |
-| `description` | text | not null |
 | `release_year` | number | not null |
 | `genre` | string | not null |
 | `genre_tags` | object/array | not null |
-| `studio` | string | not null |
 | `portrait` | string | not null |
-| `background_image` | string | not null |
-| `additional_images` | array | not null |
-| `video_url` | string | not null |
 | `max_players` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
